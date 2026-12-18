@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/yandramandara54/net-id/main/",
     "githubUrl": "https://github.com/yandramandara54/net-id"
   },
-  "generatedAt": "2026-12-18T13:20:42Z",
-  "count": 11,
+  "generatedAt": "2026-12-18T13:29:55Z",
+  "count": 12,
   "clips": [
     {
       "id": "Can Go Up Can Go Down",
@@ -281,6 +281,51 @@
           "label": "English",
           "src": "I Know You Want It/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-4/main/I%20Know%20You%20Want%20It/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "No Rules Rules",
+      "folder": "No Rules Rules",
+      "title": "No Rules Rules",
+      "description": "",
+      "tags": [],
+      "repo": "yandramandara54/net-id-data-12",
+      "branch": "main",
+      "src": "No Rules Rules/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-12/main/No%20Rules%20Rules/index.m3u8",
+      "thumbnail": "No Rules Rules/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/yandramandara54/net-id-data-12/main/No%20Rules%20Rules/thumb.jpg",
+      "duration": 4891.25,
+      "durationLabel": "1:21:31",
+      "segments": 978,
+      "fileCount": 984,
+      "sizeMB": 3178.93,
+      "createdAt": "2026-12-18T13:21:06Z",
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "No Rules Rules/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-12/main/No%20Rules%20Rules/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesian_original_forced",
+          "lang": "id",
+          "label": "Indonesia (Original Forced)",
+          "src": "No Rules Rules/subs/indonesian_original_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-12/main/No%20Rules%20Rules/subs/indonesian_original_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "No Rules Rules/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-12/main/No%20Rules%20Rules/subs/english.vtt",
           "default": false
         }
       ]
