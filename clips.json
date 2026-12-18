@@ -7,9 +7,46 @@
     "rawUrl": "https://raw.githubusercontent.com/yandramandara54/net-id/main/",
     "githubUrl": "https://github.com/yandramandara54/net-id"
   },
-  "generatedAt": "2026-12-18T12:58:19Z",
-  "count": 9,
+  "generatedAt": "2026-12-18T13:09:15Z",
+  "count": 10,
   "clips": [
+    {
+      "id": "Can Go Up Can Go Down",
+      "folder": "Can Go Up Can Go Down",
+      "title": "Can Go Up Can Go Down",
+      "description": "",
+      "tags": [],
+      "repo": "yandramandara54/net-id-data-10",
+      "branch": "main",
+      "src": "Can Go Up Can Go Down/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-10/main/Can%20Go%20Up%20Can%20Go%20Down/index.m3u8",
+      "thumbnail": "Can Go Up Can Go Down/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/yandramandara54/net-id-data-10/main/Can%20Go%20Up%20Can%20Go%20Down/thumb.jpg",
+      "duration": 4933.17,
+      "durationLabel": "1:22:13",
+      "segments": 1234,
+      "fileCount": 1239,
+      "sizeMB": 3973.07,
+      "createdAt": "2026-12-18T12:58:41Z",
+      "subtitles": [
+        {
+          "id": "indonesian_original_forced",
+          "lang": "id",
+          "label": "Indonesia (Original Forced)",
+          "src": "Can Go Up Can Go Down/subs/indonesian_original_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-10/main/Can%20Go%20Up%20Can%20Go%20Down/subs/indonesian_original_forced.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Can Go Up Can Go Down/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-10/main/Can%20Go%20Up%20Can%20Go%20Down/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Forgotten Rules",
       "folder": "Forgotten Rules",
