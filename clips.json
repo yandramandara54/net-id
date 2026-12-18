@@ -11,17 +11,17 @@
   "count": 1,
   "clips": [
     {
-      "id": "net-id",
-      "folder": "net-id",
-      "title": "net-id",
+      "id": "Up OK Down OK",
+      "folder": "Up OK Down OK",
+      "title": "Up OK Down OK",
       "description": "",
       "tags": [],
       "repo": "yandramandara54/net-id-data-1",
       "branch": "main",
-      "src": "net-id/index.m3u8",
-      "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-1/main/net-id/index.m3u8",
-      "thumbnail": "net-id/thumb.jpg",
-      "remoteThumbnail": "https://raw.githubusercontent.com/yandramandara54/net-id-data-1/main/net-id/thumb.jpg",
+      "src": "Up OK Down OK/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-1/main/Up%20OK%20Down%20OK/index.m3u8",
+      "thumbnail": "Up OK Down OK/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/yandramandara54/net-id-data-1/main/Up%20OK%20Down%20OK/thumb.jpg",
       "duration": 5172.54,
       "durationLabel": "1:26:13",
       "segments": 1724,
@@ -33,16 +33,16 @@
           "id": "indonesian_original_forced",
           "lang": "id",
           "label": "Indonesia (Original Forced)",
-          "src": "net-id/subs/indonesian_original_forced.vtt",
-          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-1/main/net-id/subs/indonesian_original_forced.vtt",
+          "src": "Up OK Down OK/subs/indonesian_original_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-1/main/Up%20OK%20Down%20OK/subs/indonesian_original_forced.vtt",
           "default": true
         },
         {
           "id": "english",
           "lang": "en",
           "label": "English",
-          "src": "net-id/subs/english.vtt",
-          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-1/main/net-id/subs/english.vtt",
+          "src": "Up OK Down OK/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-1/main/Up%20OK%20Down%20OK/subs/english.vtt",
           "default": false
         }
       ]
