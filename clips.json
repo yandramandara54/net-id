@@ -7,9 +7,46 @@
     "rawUrl": "https://raw.githubusercontent.com/yandramandara54/net-id/main/",
     "githubUrl": "https://github.com/yandramandara54/net-id"
   },
-  "generatedAt": "2026-12-18T11:18:49Z",
-  "count": 2,
+  "generatedAt": "2026-12-18T11:33:35Z",
+  "count": 3,
   "clips": [
+    {
+      "id": "Front OK Behind OK",
+      "folder": "Front OK Behind OK",
+      "title": "Front OK Behind OK",
+      "description": "",
+      "tags": [],
+      "repo": "yandramandara54/net-id-data-3",
+      "branch": "main",
+      "src": "Front OK Behind OK/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-3/main/Front%20OK%20Behind%20OK/index.m3u8",
+      "thumbnail": "Front OK Behind OK/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/yandramandara54/net-id-data-3/main/Front%20OK%20Behind%20OK/thumb.jpg",
+      "duration": 5208.42,
+      "durationLabel": "1:26:48",
+      "segments": 1737,
+      "fileCount": 1742,
+      "sizeMB": 5100.79,
+      "createdAt": "2026-12-18T11:19:32Z",
+      "subtitles": [
+        {
+          "id": "indonesian_original_forced",
+          "lang": "id",
+          "label": "Indonesia (Original Forced)",
+          "src": "Front OK Behind OK/subs/indonesian_original_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-3/main/Front%20OK%20Behind%20OK/subs/indonesian_original_forced.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Front OK Behind OK/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-3/main/Front%20OK%20Behind%20OK/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "The Longer The Better",
       "folder": "The Longer The Better",
