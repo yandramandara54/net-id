@@ -1,9 +1,24 @@
 (() => {
   "use strict";
 
-  const MAIN_REPO_FULL = "dickyhasni21/net-id";
-  const DEFAULT_REPO_RAW_BASE =
-    "https://raw.githubusercontent.com/dickyhasni21/net-id/main/";
+  function detectHostedGitHubRepo() {
+    const h = (window.location.hostname || "").toLowerCase();
+    const m = h.match(/^([^.]+)\.github\.io$/);
+    if (!m) return null;
+    const owner = m[1];
+    const segs = (window.location.pathname || "/").split("/").filter(Boolean);
+    const repo = segs[0] || `${owner}.github.io`;
+    return {
+      owner,
+      repo,
+      full: `${owner}/${repo}`,
+      rawBase: `https://raw.githubusercontent.com/${owner}/${repo}/main/`,
+    };
+  }
+
+  const HOSTED_REPO = detectHostedGitHubRepo();
+  let mainRepoFull = HOSTED_REPO ? HOSTED_REPO.full : "";
+  const DEFAULT_REPO_RAW_BASE = HOSTED_REPO ? HOSTED_REPO.rawBase : "";
   const BASE_PAGE_TITLE = "FILEM — Video Player";
 
   const brandHome = document.getElementById("brandHome");
@@ -374,7 +389,9 @@
   }
 
   function isExternalDataRepo(clip) {
-    return Boolean(clip.repo && clip.repo.toLowerCase() !== MAIN_REPO_FULL.toLowerCase());
+    if (!clip.repo) return false;
+    if (!mainRepoFull) return true;
+    return clip.repo.toLowerCase() !== mainRepoFull.toLowerCase();
   }
 
   function withCacheBust(url) {
@@ -1608,23 +1625,31 @@
           return await resp.json();
         }
       } catch {
-        // fallback ke repo
+        // fallback ke raw repo milik domain ini sendiri
       }
     }
 
-    const repoResp = await fetch(withCacheBust(DEFAULT_REPO_RAW_BASE + "clips.json"), {
-      cache: "no-store",
-    });
-    if (!repoResp.ok) {
+    if (DEFAULT_REPO_RAW_BASE) {
+      const repoResp = await fetch(withCacheBust(DEFAULT_REPO_RAW_BASE + "clips.json"), {
+        cache: "no-store",
+      });
+      if (repoResp.ok) {
+        return await repoResp.json();
+      }
       throw new Error(`HTTP ${repoResp.status}`);
     }
-    return await repoResp.json();
+
+    throw new Error("clips.json tidak ditemukan.");
   }
 
   async function fetchOptionalPreviews() {
-    const urls = isFileProtocol
-      ? [DEFAULT_REPO_RAW_BASE + "live_previews.json"]
-      : ["./live_previews.json", DEFAULT_REPO_RAW_BASE + "live_previews.json"];
+    const urls = [];
+    if (!isFileProtocol) {
+      urls.push("./live_previews.json");
+    }
+    if (repoRawBase) {
+      urls.push(repoRawBase + "live_previews.json");
+    }
     for (const u of urls) {
       try {
         const resp = await fetch(withCacheBust(u), { cache: "no-store" });
@@ -1653,6 +1678,9 @@
       const data = await fetchManifest();
       if (data.repo && data.repo.rawUrl) {
         repoRawBase = data.repo.rawUrl;
+      }
+      if (data.repo && data.repo.owner && data.repo.name) {
+        mainRepoFull = `${data.repo.owner}/${data.repo.name}`;
       }
 
       const mainClips = Array.isArray(data.clips) ? data.clips : [];
