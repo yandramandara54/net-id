@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/yandramandara54/net-id/main/",
     "githubUrl": "https://github.com/yandramandara54/net-id"
   },
-  "generatedAt": "2026-12-18T12:09:45Z",
-  "count": 5,
+  "generatedAt": "2026-12-18T12:19:34Z",
+  "count": 6,
   "clips": [
     {
       "id": "Front OK Behind OK",
@@ -125,6 +125,51 @@
           "label": "English",
           "src": "I Know You Want It/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-4/main/I%20Know%20You%20Want%20It/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Please Be Patient",
+      "folder": "Please Be Patient",
+      "title": "Please Be Patient",
+      "description": "",
+      "tags": [],
+      "repo": "yandramandara54/net-id-data-6",
+      "branch": "main",
+      "src": "Please Be Patient/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-6/main/Please%20Be%20Patient/index.m3u8",
+      "thumbnail": "Please Be Patient/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/yandramandara54/net-id-data-6/main/Please%20Be%20Patient/thumb.jpg",
+      "duration": 4656.25,
+      "durationLabel": "1:17:36",
+      "segments": 1164,
+      "fileCount": 1170,
+      "sizeMB": 3508.72,
+      "createdAt": "2026-12-18T12:10:06Z",
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Please Be Patient/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-6/main/Please%20Be%20Patient/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesian_original_forced",
+          "lang": "id",
+          "label": "Indonesia (Original Forced)",
+          "src": "Please Be Patient/subs/indonesian_original_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-6/main/Please%20Be%20Patient/subs/indonesian_original_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Please Be Patient/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-6/main/Please%20Be%20Patient/subs/english.vtt",
           "default": false
         }
       ]
