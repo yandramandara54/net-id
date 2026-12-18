@@ -7,9 +7,46 @@
     "rawUrl": "https://raw.githubusercontent.com/yandramandara54/net-id/main/",
     "githubUrl": "https://github.com/yandramandara54/net-id"
   },
-  "generatedAt": "2026-12-18T10:48:34Z",
-  "count": 1,
+  "generatedAt": "2026-12-18T11:18:49Z",
+  "count": 2,
   "clips": [
+    {
+      "id": "The Longer The Better",
+      "folder": "The Longer The Better",
+      "title": "The Longer The Better",
+      "description": "",
+      "tags": [],
+      "repo": "yandramandara54/net-id-data-2",
+      "branch": "main",
+      "src": "The Longer The Better/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-2/main/The%20Longer%20The%20Better/index.m3u8",
+      "thumbnail": "The Longer The Better/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/yandramandara54/net-id-data-2/main/The%20Longer%20The%20Better/thumb.jpg",
+      "duration": 5503.0,
+      "durationLabel": "1:31:43",
+      "segments": 1834,
+      "fileCount": 1839,
+      "sizeMB": 5617.98,
+      "createdAt": "2026-12-18T11:02:00Z",
+      "subtitles": [
+        {
+          "id": "indonesian_original_forced",
+          "lang": "id",
+          "label": "Indonesia (Original Forced)",
+          "src": "The Longer The Better/subs/indonesian_original_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-2/main/The%20Longer%20The%20Better/subs/indonesian_original_forced.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "The Longer The Better/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/yandramandara54/net-id-data-2/main/The%20Longer%20The%20Better/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Up OK Down OK",
       "folder": "Up OK Down OK",
