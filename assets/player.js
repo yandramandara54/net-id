@@ -383,9 +383,15 @@
     return clip.remoteUrl || toRepoRawUrl(clip.src);
   }
 
+  function appendThumbVersion(url, clip) {
+    if (!url || !clip || !clip.thumbVersion) return url;
+    const sep = url.includes("?") ? "&" : "?";
+    return `${url}${sep}v=${encodeURIComponent(String(clip.thumbVersion))}`;
+  }
+
   function getRemoteThumbUrl(clip) {
-    if (clip.remoteThumbnail) return clip.remoteThumbnail;
-    return clip.thumbnail ? toRepoRawUrl(clip.thumbnail) : null;
+    const base = clip.remoteThumbnail || (clip.thumbnail ? toRepoRawUrl(clip.thumbnail) : null);
+    return appendThumbVersion(base, clip);
   }
 
   function isExternalDataRepo(clip) {
@@ -985,9 +991,9 @@
     const remoteThumb = getRemoteThumbUrl(clip);
     if (!clip.thumbnail && !remoteThumb) return null;
     if (isFileProtocol) return remoteThumb;
-    if (isLocalHost) return clip.thumbnail ? toLocalUrl(clip.thumbnail) : remoteThumb;
+    if (isLocalHost) return clip.thumbnail ? appendThumbVersion(toLocalUrl(clip.thumbnail), clip) : remoteThumb;
     if (isExternalDataRepo(clip)) return remoteThumb;
-    return clip.thumbnail ? toLocalUrl(clip.thumbnail) : remoteThumb;
+    return clip.thumbnail ? appendThumbVersion(toLocalUrl(clip.thumbnail), clip) : remoteThumb;
   }
 
   function updateNavButtons() {
@@ -1316,18 +1322,6 @@
       thumbWrap.className = "thumb-wrap";
       thumbWrap.appendChild(createThumbImage(clip));
 
-      const dur = document.createElement("span");
-      dur.className = "thumb-duration";
-      dur.textContent = clip.durationLabel || "00:00";
-      thumbWrap.appendChild(dur);
-
-      if (Array.isArray(clip.subtitles) && clip.subtitles.length > 0) {
-        const cc = document.createElement("span");
-        cc.className = "thumb-cc-badge";
-        cc.textContent = "CC";
-        thumbWrap.appendChild(cc);
-      }
-
       const body = document.createElement("div");
       body.className = "clip-item-body";
 
@@ -1335,7 +1329,16 @@
       title.className = "clip-item-title";
       title.textContent = clip.title || clip.id;
 
+      const metaParts = [clip.durationLabel || "00:00"];
+      if (Array.isArray(clip.subtitles) && clip.subtitles.length > 0) {
+        metaParts.push(clip.subtitles.length > 1 ? `CC (${clip.subtitles.length})` : "CC");
+      }
+      const meta = document.createElement("div");
+      meta.className = "clip-item-meta";
+      meta.textContent = metaParts.join(" • ");
+
       body.appendChild(title);
+      body.appendChild(meta);
       btn.appendChild(thumbWrap);
       btn.appendChild(body);
       btn.addEventListener("click", () =>
